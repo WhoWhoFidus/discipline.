@@ -1,17 +1,13 @@
-# Сборка и кэш Gradle
 .gradle/
 build/
 *.apk
 *.aab
 
-# Локальная конфигурация (путь к SDK у каждого свой)
 local.properties
 
-# Файлы IDE
 .idea/
 *.iml
 
-# Ключи подписи (абсолютно нельзя загружать!)
 *.keystore
 *.jks
 key.properties
