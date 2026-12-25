@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Тема системного splash-экрана (совместимая библиотека) -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <!-- Фон системного экрана = фону вашей Lottie-разметки, чтобы не было белой вспышки -->
+        <item name="windowSplashScreenBackground">#E1E1E1</item>
+        <!-- Скрываем стандартную иконку приложения -->
+        <item name="windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+        <!-- Длительность 0, чтобы сразу перейти к SplashActivity -->
+        <item name="windowSplashScreenAnimationDuration">0</item>
+        <!-- Тема для самой SplashActivity после закрытия системного splash -->
+        <item name="postSplashScreenTheme">@style/Theme.App.SplashContent</item>
+    </style>
+
+    <!-- Тема содержимого SplashActivity: без ActionBar и с тем же фоном окна -->
+    <style name="Theme.App.SplashContent" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">#E1E1E1</item>
+    </style>
+</resources>
